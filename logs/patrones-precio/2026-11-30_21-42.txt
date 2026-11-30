@@ -1,0 +1,196 @@
+npm warn exec The following package was not found and will be installed: tsx@4.23.15
+◇ injected env (0) from .env.local // tip: ◈ secrets for agents [www.dotenvx.com]
+Analizando 32 tienda(s)…
+
+[padelstyle]
+  Observaciones: 2772 · Productos: 195 · Días cubiertos: 15
+  Bajadas de precio detectadas: 63
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[padelspain]
+  Observaciones: 3327 · Productos: 224 · Días cubiertos: 15
+  Bajadas de precio detectadas: 18
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[m1padel]
+  Observaciones: 10110 · Productos: 344 · Días cubiertos: 30
+  Bajadas de precio detectadas: 353
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[padelkiwi]
+  Observaciones: 2800 · Productos: 187 · Días cubiertos: 15
+  Bajadas de precio detectadas: 120
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: sábado
+  Fiable: sí
+
+[time2padel]
+  Observaciones: 586 · Productos: 126 · Días cubiertos: 8
+  Bajadas de precio detectadas: 10
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: no — Solo 8 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[misterpadel]
+  Observaciones: 2026 · Productos: 139 · Días cubiertos: 15
+  Bajadas de precio detectadas: 66
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[ofertasdepadel]
+  Observaciones: 4077 · Productos: 334 · Días cubiertos: 15
+  Bajadas de precio detectadas: 166
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[padelmania]
+  Observaciones: 1744 · Productos: 138 · Días cubiertos: 15
+  Bajadas de precio detectadas: 34
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[padeltienda]
+  Observaciones: 2503 · Productos: 189 · Días cubiertos: 14
+  Bajadas de precio detectadas: 54
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[virtualpadel]
+  Observaciones: 5294 · Productos: 183 · Días cubiertos: 30
+  Bajadas de precio detectadas: 64
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: domingo
+  Fiable: sí
+
+[stockpadel] sin datos en price_history_log todavía — se omite.
+[originalpadel]
+  Observaciones: 6488 · Productos: 595 · Días cubiertos: 14
+  Bajadas de precio detectadas: 173
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[futurapadelshop]
+  Observaciones: 6423 · Productos: 217 · Días cubiertos: 30
+  Bajadas de precio detectadas: 892
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: miércoles
+  Fiable: sí
+
+[padelvice] sin datos en price_history_log todavía — se omite.
+[justpadel]
+  Observaciones: 6430 · Productos: 280 · Días cubiertos: 30
+  Bajadas de precio detectadas: 71
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[outletdepadel]
+  Observaciones: 420 · Productos: 105 · Días cubiertos: 4
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 4 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[keepadel] sin datos en price_history_log todavía — se omite.
+[starvie]
+  Observaciones: 87 · Productos: 8 · Días cubiertos: 14
+  Bajadas de precio detectadas: 0
+  Fiable: sí
+
+[pelotapadel]
+  Observaciones: 1520 · Productos: 122 · Días cubiertos: 15
+  Bajadas de precio detectadas: 29
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: sábado
+  Fiable: sí
+
+[romasport]
+  Observaciones: 924 · Productos: 68 · Días cubiertos: 14
+  Bajadas de precio detectadas: 0
+  Fiable: sí
+
+[padelproshop]
+  Observaciones: 5250 · Productos: 375 · Días cubiertos: 14
+  Bajadas de precio detectadas: 82
+  Hora más frecuente de bajada: 13:00 (hora España)
+  Día más frecuente de bajada: miércoles
+  Fiable: sí
+
+[tennispoint]
+  Observaciones: 3151 · Productos: 252 · Días cubiertos: 14
+  Bajadas de precio detectadas: 350
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[padelnuestro]
+  Observaciones: 9451 · Productos: 755 · Días cubiertos: 14
+  Bajadas de precio detectadas: 240
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: jueves
+  Fiable: sí
+
+[padelmarket]
+  Observaciones: 3532 · Productos: 238 · Días cubiertos: 15
+  Bajadas de precio detectadas: 11
+  Hora más frecuente de bajada: 13:00 (hora España)
+  Día más frecuente de bajada: miércoles
+  Fiable: sí
+
+[padelcoronado]
+  Observaciones: 1623 · Productos: 132 · Días cubiertos: 15
+  Bajadas de precio detectadas: 28
+  Hora más frecuente de bajada: 12:00 (hora España)
+  Día más frecuente de bajada: domingo
+  Fiable: sí
+
+[padelzoom]
+  Observaciones: 11107 · Productos: 749 · Días cubiertos: 15
+  Bajadas de precio detectadas: 339
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: jueves
+  Fiable: sí
+
+[padeliberico]
+  Observaciones: 1955 · Productos: 166 · Días cubiertos: 14
+  Bajadas de precio detectadas: 16
+  Hora más frecuente de bajada: 13:00 (hora España)
+  Día más frecuente de bajada: domingo
+  Fiable: sí
+
+[tiendapadelpoint] sin datos en price_history_log todavía — se omite.
+[streetpadel]
+  Observaciones: 13121 · Productos: 507 · Días cubiertos: 30
+  Bajadas de precio detectadas: 558
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: jueves
+  Fiable: sí
+
+[zonadepadel]
+  Observaciones: 793 · Productos: 397 · Días cubiertos: 2
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 2 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[tiendapadel5]
+  Observaciones: 2997 · Productos: 221 · Días cubiertos: 14
+  Bajadas de precio detectadas: 27
+  Hora más frecuente de bajada: 13:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[allforpadel]
+  Observaciones: 1250 · Productos: 96 · Días cubiertos: 14
+  Bajadas de precio detectadas: 46
+  Hora más frecuente de bajada: 13:00 (hora España)
+  Día más frecuente de bajada: miércoles
+  Fiable: sí
+
