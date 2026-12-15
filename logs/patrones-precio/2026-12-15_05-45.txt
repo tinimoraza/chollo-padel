@@ -1,0 +1,150 @@
+npm warn exec The following package was not found and will be installed: tsx@4.23.16
+◇ injected env (0) from .env.local // tip: ⌘ enable debugging { debug: true }
+Analizando 32 tienda(s)…
+
+[padelstyle]
+  Observaciones: 183 · Productos: 183 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelspain]
+  Observaciones: 220 · Productos: 220 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[m1padel]
+  Observaciones: 9585 · Productos: 345 · Días cubiertos: 29
+  Bajadas de precio detectadas: 276
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[padelkiwi]
+  Observaciones: 186 · Productos: 186 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[time2padel] sin datos en price_history_log todavía — se omite.
+[misterpadel]
+  Observaciones: 137 · Productos: 137 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[ofertasdepadel]
+  Observaciones: 281 · Productos: 281 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelmania]
+  Observaciones: 120 · Productos: 120 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padeltienda]
+  Observaciones: 178 · Productos: 178 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[virtualpadel]
+  Observaciones: 4948 · Productos: 184 · Días cubiertos: 29
+  Bajadas de precio detectadas: 96
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: domingo
+  Fiable: sí
+
+[stockpadel] sin datos en price_history_log todavía — se omite.
+[originalpadel]
+  Observaciones: 569 · Productos: 569 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[futurapadelshop]
+  Observaciones: 6141 · Productos: 226 · Días cubiertos: 29
+  Bajadas de precio detectadas: 1071
+  Hora más frecuente de bajada: 21:00 (hora España)
+  Día más frecuente de bajada: lunes
+  Fiable: sí
+
+[padelvice] sin datos en price_history_log todavía — se omite.
+[justpadel]
+  Observaciones: 7345 · Productos: 286 · Días cubiertos: 29
+  Bajadas de precio detectadas: 119
+  Hora más frecuente de bajada: 14:00 (hora España)
+  Día más frecuente de bajada: viernes
+  Fiable: sí
+
+[outletdepadel]
+  Observaciones: 105 · Productos: 105 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[keepadel] sin datos en price_history_log todavía — se omite.
+[starvie]
+  Observaciones: 6 · Productos: 6 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[pelotapadel]
+  Observaciones: 114 · Productos: 114 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[romasport]
+  Observaciones: 65 · Productos: 65 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelproshop]
+  Observaciones: 375 · Productos: 375 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[tennispoint]
+  Observaciones: 215 · Productos: 215 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelnuestro]
+  Observaciones: 641 · Productos: 641 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelmarket]
+  Observaciones: 230 · Productos: 230 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelcoronado]
+  Observaciones: 104 · Productos: 104 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padelzoom]
+  Observaciones: 744 · Productos: 744 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[padeliberico]
+  Observaciones: 131 · Productos: 131 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[tiendapadelpoint] sin datos en price_history_log todavía — se omite.
+[streetpadel]
+  Observaciones: 11178 · Productos: 492 · Días cubiertos: 29
+  Bajadas de precio detectadas: 328
+  Hora más frecuente de bajada: 15:00 (hora España)
+  Día más frecuente de bajada: jueves
+  Fiable: sí
+
+[zonadepadel] sin datos en price_history_log todavía — se omite.
+[tiendapadel5]
+  Observaciones: 213 · Productos: 213 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
+[allforpadel]
+  Observaciones: 95 · Productos: 95 · Días cubiertos: 1
+  Bajadas de precio detectadas: 0
+  Fiable: no — Solo 1 día(s) de histórico — hacen falta ≥14 para que el patrón sea fiable.
+
